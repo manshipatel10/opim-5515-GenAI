@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="435" viewBox="0 0 800 435" role="img" aria-labelledby="title description">
+<title id="title">Monthly revenue, January–June 2025</title>
+<desc id="description">Six monthly revenue bars. Total revenue was 473,566.31.</desc>
+<rect width="800" height="435" fill="#f5f8fc"/>
+<g font-family="system-ui, sans-serif" fill="#142746">
+<text x="34" y="48" font-size="28" font-weight="700">Monthly revenue · January–June 2025</text>
+<text x="34" y="80" font-size="17">Six-month total 473,566.31</text>
+<path d="M 94 370.00 H 766" stroke="#cbd5e1"/>
+<text x="83" y="374.00" text-anchor="end" font-size="12">0</text>
+<path d="M 94 321.00 H 766" stroke="#cbd5e1"/>
+<text x="83" y="325.00" text-anchor="end" font-size="12">20,000</text>
+<path d="M 94 272.00 H 766" stroke="#cbd5e1"/>
+<text x="83" y="276.00" text-anchor="end" font-size="12">40,000</text>
+<path d="M 94 223.00 H 766" stroke="#cbd5e1"/>
+<text x="83" y="227.00" text-anchor="end" font-size="12">60,000</text>
+<path d="M 94 174.00 H 766" stroke="#cbd5e1"/>
+<text x="83" y="178.00" text-anchor="end" font-size="12">80,000</text>
+<path d="M 94 125.00 H 766" stroke="#cbd5e1"/>
+<text x="83" y="129.00" text-anchor="end" font-size="12">100,000</text>
+<rect x="111" y="146.69" width="68" height="223.31" rx="3" fill="#176e82"/>
+<text x="145" y="136.69" text-anchor="middle" font-size="14" font-weight="650">91,148.72</text>
+<text x="145" y="397" text-anchor="middle" font-size="15">Jan</text>
+<rect x="223" y="182.31" width="68" height="187.69" rx="3" fill="#176e82"/>
+<text x="257" y="172.31" text-anchor="middle" font-size="14" font-weight="650">76,609.03</text>
+<text x="257" y="397" text-anchor="middle" font-size="15">Feb</text>
+<rect x="335" y="168.43" width="68" height="201.57" rx="3" fill="#176e82"/>
+<text x="369" y="158.43" text-anchor="middle" font-size="14" font-weight="650">82,274.65</text>
+<text x="369" y="397" text-anchor="middle" font-size="15">Mar</text>
+<rect x="447" y="189.95" width="68" height="180.05" rx="3" fill="#176e82"/>
+<text x="481" y="179.95" text-anchor="middle" font-size="14" font-weight="650">73,488.42</text>
+<text x="481" y="397" text-anchor="middle" font-size="15">Apr</text>
+<rect x="559" y="179.90" width="68" height="190.10" rx="3" fill="#176e82"/>
+<text x="593" y="169.90" text-anchor="middle" font-size="14" font-weight="650">77,591.08</text>
+<text x="593" y="397" text-anchor="middle" font-size="15">May</text>
+<rect x="671" y="192.49" width="68" height="177.51" rx="3" fill="#176e82"/>
+<text x="705" y="182.49" text-anchor="middle" font-size="14" font-weight="650">72,454.41</text>
+<text x="705" y="397" text-anchor="middle" font-size="15">Jun</text>
+</g></svg>
