@@ -1,0 +1,32 @@
+source_row,transaction_id,date,region,store_id,product_category,units,unit_price,revenue,disposition,reason
+26,T100168,2025-04-27,,303,Footwear,10,108.14,1081.4,missing_input,Missing region
+57,T100782,03/01/2025,,101,Equipment,4,36.01,144.04,missing_input,Missing region
+91,T100736,31-Jan-2025,,301,Outerwear,7,200.69,1404.83,missing_input,Missing region
+123,T100296,05/04/2025,S,202,Equipment,9,743.0,6687.0,price_outlier,Equipment unit price USD 743.00 exceeds USD 197.13
+268,T100786,14-Feb-2025,,102,Outerwear,3,164.83,494.49,missing_input,Missing region
+275,T100486,2025-02-17,,302,Outerwear,2,120.92,241.84,missing_input,Missing region
+298,T100214,03-Apr-2025,,103,Apparel,6,38.97,233.82,missing_input,Missing region
+338,T100049,2025-06-06,,103,Footwear,8,113.92,911.36,missing_input,Missing region
+367,T100831,20-Feb-2025,,103,Accessories,6,9.23,55.38,missing_input,Missing region
+382,T100796,18-Apr-2025,,401,Equipment,12,71.63,859.56,missing_input,Missing region
+414,T100131,02/10/2025,,403,Footwear,7,58.36,408.52,missing_input,Missing region
+437,T100358,2025-03-03,,401,Accessories,1,19.68,19.68,missing_input,Missing region
+518,T100784,2025-01-14,South,202,Footwear,7,760.6,5324.2,price_outlier,Footwear unit price USD 760.60 exceeds USD 260.34
+545,T100646,2025-02-20,East,303,Equipment,12,597.7,7172.4,price_outlier,Equipment unit price USD 597.70 exceeds USD 197.13
+584,T100919,2025-04-03,,201,Apparel,10,39.49,394.9,missing_input,Missing region
+622,T100910,01-Apr-2025,,402,Apparel,12,46.42,557.04,missing_input,Missing region
+715,T100127,21-Jun-2025,,103,Apparel,9,31.64,284.76,missing_input,Missing region
+769,T100075,13-Mar-2025,,401,Apparel,1,41.78,41.78,missing_input,Missing region
+777,T100032,04/26/2025,South,202,Accessories,12,335.3,4023.6,price_outlier,Accessories unit price USD 335.30 exceeds USD 71.79
+860,T100020,2025-06-13,West,403,Apparel,2,258.4,516.8,price_outlier,Apparel unit price USD 258.40 exceeds USD 132.15
+917,T100543,2025-03-23,East,302,Apparel,9,310.3,2792.7,price_outlier,Apparel unit price USD 310.30 exceeds USD 132.15
+922,T100116,26-Feb-2025,,303,Apparel,10,25.34,253.4,missing_input,Missing region
+926,T100729,2025-01-15,,103,Outerwear,8,180.43,1443.44,missing_input,Missing region
+940,T100489,28-Jan-2025,,102,Outerwear,3,215.81,647.43,missing_input,Missing region
+960,T100887,01/01/2025,,302,Apparel,4,34.46,137.84,missing_input,Missing region
+964,T100890,09-May-2025,,401,Outerwear,9,106.45,958.05,missing_input,Missing region
+972,T100698,02/13/2025,,201,Equipment,10,88.03,880.3,missing_input,Missing region
+985,T100053,19-Mar-2025,,202,Footwear,5,47.87,239.35,missing_input,Missing region
+1017,T100416,01/16/2025,,201,Apparel,8,45.05,360.4,missing_input,Missing region
+1018,T100915,22-Feb-2025,,202,Equipment,7,65.92,461.44,missing_input,Missing region
+1025,T100403,2025-04-01,,303,Footwear,11,52.12,573.32,missing_input,Missing region
