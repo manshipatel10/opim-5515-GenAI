@@ -1,0 +1,76 @@
+source_row,transaction_id,date,region,store_id,product_category,units,unit_price,revenue,disposition,reason
+4,T200670,14-Nov-2025,,101,Equipment,7,32.29,226.03,missing_input,Missing region
+45,T200636,11/02/2025,,401,Accessories,1,32.48,32.48,missing_input,Missing region
+46,T200771,26-Dec-2025,,201,Footwear,4,63.17,252.68,missing_input,Missing region
+62,T200217,2025-11-28,,302,Outerwear,3,70.32,210.96,missing_input,Missing region
+64,T200138,08-Dec-2025,,103,Apparel,4,23.43,93.72,missing_input,Missing region
+69,T200548,07/21/2025,,102,Outerwear,9,143.7,1293.3,missing_input,Missing region
+75,T200639,09/01/2025,,401,Equipment,1,92.86,92.86,missing_input,Missing region
+78,T200115,08/18/2025,,403,Outerwear,3,77.43,232.29,missing_input,Missing region
+98,T200472,2025-09-07,,404,Apparel,4,34.06,136.24,missing_input,Missing region
+156,T200362,08/06/2025,,302,Equipment,11,36.12,397.32,missing_input,Missing region
+183,T200017,09/30/2025,,103,Accessories,5,31.54,157.7,missing_input,Missing region
+196,T200594,28-Nov-2025,,301,Equipment,9,25.43,228.87,missing_input,Missing region
+206,T200185,2025-12-27,,403,Outerwear,7,194.29,1360.03,missing_input,Missing region
+228,T200190,12/20/2025,,202,Outerwear,1,126.53,126.53,missing_input,Missing region
+230,T200073,2025-11-17,,404,Equipment,8,37.23,297.84,missing_input,Missing region
+262,T200828,20-Nov-2025,West,404,Accessories,6,199.4,1196.4,price_outlier,Accessories price USD 199.40 exceeds USD 61.89
+293,T200065,2025-12-01,,101,Equipment,11,77.53,852.83,missing_input,Missing region
+302,T200237,2025-07-24,,404,Accessories,7,10.93,76.51,missing_input,Missing region
+306,T200459,12/23/2025,,302,Apparel,11,62.6,688.6,missing_input,Missing region
+316,T200010,06-Nov-2025,,101,Accessories,4,23.23,92.92,missing_input,Missing region
+324,T200122,11/06/2025,,101,Footwear,9,72.04,648.36,missing_input,Missing region
+333,T200375,07/01/2025,,201,Apparel,6,61.25,367.5,missing_input,Missing region
+344,T200026,2025-11-16,East,301,Outerwear,8,1581.9,12655.2,price_outlier,"Outerwear price USD 1,581.90 exceeds USD 447.45"
+355,T200054,05-Nov-2025,,403,Footwear,11,117.13,1288.43,missing_input,Missing region
+393,T200146,07/15/2025,,201,Equipment,10,70.87,708.7,missing_input,Missing region
+407,T200515,2025-08-01,,103,Footwear,4,120.57,482.28,missing_input,Missing region
+413,T200086,2025-09-20,,103,Outerwear,8,136.64,1093.12,missing_input,Missing region
+425,T200683,2025-12-20,South,202,Footwear,12,1203.7,14444.4,price_outlier,"Footwear price USD 1,203.70 exceeds USD 278.73"
+430,T200350,13-Dec-2025,,201,Equipment,9,37.99,341.91,missing_input,Missing region
+484,T200106,01-Nov-2025,,403,Equipment,2,74.22,148.44,missing_input,Missing region
+496,T200416,23-Nov-2025,,102,Footwear,12,125.7,1508.4,missing_input,Missing region
+506,T200894,2025-12-10,,402,Apparel,12,20.56,246.72,missing_input,Missing region
+517,T200721,05-Aug-2025,,103,Outerwear,5,192.66,963.3,missing_input,Missing region
+519,T200175,10/13/2025,East,302,Equipment,2,271.9,543.8,price_outlier,Equipment price USD 271.90 exceeds USD 173.98
+523,T200299,28-Jul-2025,,302,Apparel,1,26.4,26.4,missing_input,Missing region
+526,T200809,07-Aug-2025,,402,Outerwear,7,82.42,576.94,missing_input,Missing region
+534,T200194,08/17/2025,,303,Equipment,8,69.07,552.56,missing_input,Missing region
+535,T200053,12-Sep-2025,,303,Accessories,10,32.14,321.4,missing_input,Missing region
+541,T200257,14-Nov-2025,,301,Equipment,7,27.32,191.24,missing_input,Missing region
+547,T200849,26-Oct-2025,West,402,Equipment,2,275.0,550.0,price_outlier,Equipment price USD 275.00 exceeds USD 173.98
+558,T200850,12/14/2025,,301,Apparel,8,40.81,326.48,missing_input,Missing region
+572,T200453,2025-09-02,,101,Outerwear,7,85.98,601.86,missing_input,Missing region
+579,T200126,11/14/2025,,102,Accessories,10,30.2,302.0,missing_input,Missing region
+581,T200751,2025-08-19,,401,Equipment,10,93.41,934.1,missing_input,Missing region
+591,T200371,07/07/2025,,101,Equipment,1,36.26,36.26,missing_input,Missing region
+603,T200002,09/29/2025,,303,Apparel,9,18.66,167.94,missing_input,Missing region
+629,T200679,2025-09-20,,404,Apparel,5,44.29,221.45,missing_input,Missing region
+632,T200256,2025-08-15,,402,Apparel,11,30.25,332.75,missing_input,Missing region
+634,T200193,15-Sep-2025,,302,Footwear,12,74.31,891.72,missing_input,Missing region
+645,T200242,08/01/2025,,103,Footwear,9,86.78,781.02,missing_input,Missing region
+668,T200642,2025-07-20,,202,Outerwear,5,142.37,711.85,missing_input,Missing region
+672,T200646,07/12/2025,,402,Equipment,8,62.84,502.72,missing_input,Missing region
+684,T200797,07/05/2025,West,403,Footwear,12,1301.6,15619.2,price_outlier,"Footwear price USD 1,301.60 exceeds USD 278.73"
+700,T200566,05-Aug-2025,SOUTH,201,Equipment,7,563.4,3943.8,price_outlier,Equipment price USD 563.40 exceeds USD 173.98
+705,T200425,08/31/2025,,402,Apparel,3,39.61,118.83,missing_input,Missing region
+738,T200704,09/08/2025,,302,Accessories,12,18.86,226.32,missing_input,Missing region
+746,T200302,2025-11-13,West,404,Apparel,6,609.7,3658.2,price_outlier,Apparel price USD 609.70 exceeds USD 125.52
+749,T200743,2025-09-05,,202,Footwear,12,45.18,542.16,missing_input,Missing region
+752,T200788,2025-08-27,,403,Accessories,6,8.9,53.4,missing_input,Missing region
+770,T200342,2025-07-06,,303,Outerwear,6,201.91,1211.46,missing_input,Missing region
+781,T200644,05-Jul-2025,north,102,Outerwear,7,752.6,5268.2,price_outlier,Outerwear price USD 752.60 exceeds USD 447.45
+784,T200161,03-Nov-2025,,401,Footwear,10,56.79,567.9,missing_input,Missing region
+791,T200129,2025-12-25,,301,Footwear,7,96.73,677.11,missing_input,Missing region
+820,T200315,26-Sep-2025,,202,Outerwear,3,109.43,328.29,missing_input,Missing region
+842,T200582,2025-08-06,North,103,Equipment,10,855.0,8550.0,price_outlier,Equipment price USD 855.00 exceeds USD 173.98
+858,T200272,09/08/2025,,202,Footwear,10,110.89,1108.9,missing_input,Missing region
+875,T200726,2025-10-05,,103,Apparel,1,58.18,58.18,missing_input,Missing region
+876,T200700,12/29/2025,,402,Apparel,7,56.83,397.81,missing_input,Missing region
+879,T200494,09/05/2025,,302,Outerwear,12,161.99,1943.88,missing_input,Missing region
+885,T200160,09/18/2025,,301,Apparel,2,59.89,119.78,missing_input,Missing region
+892,T200666,28-Nov-2025,,303,Accessories,3,13.58,40.74,missing_input,Missing region
+907,T200370,12-Sep-2025,North,103,Outerwear,10,1998.2,19982.0,price_outlier,"Outerwear price USD 1,998.20 exceeds USD 447.45"
+913,T200003,23-Nov-2025,,202,Apparel,3,24.45,73.35,missing_input,Missing region
+914,T200120,2025-12-04,,404,Outerwear,11,179.83,1978.13,missing_input,Missing region
+917,T200531,2025-08-22,,201,Apparel,11,52.26,574.86,missing_input,Missing region
